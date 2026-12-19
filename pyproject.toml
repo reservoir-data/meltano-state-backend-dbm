@@ -61,8 +61,8 @@ testing = [
   "pytest-github-actions-annotate-failures>=0.4",
 ]
 typing = [
-  "mypy>=1",
-  "ty>=0.0.1a20",
+  "mypy>=2.5",
+  "ty>=1.5",
 ]
 
 [tool.hatch.version]
